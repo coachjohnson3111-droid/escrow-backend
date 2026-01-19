@@ -1,0 +1,7 @@
+﻿services:
+  - type: web
+    name: escrow-backend
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
